@@ -195,6 +195,7 @@ Leetcode code saved in this Daily problem solution in this repo
 | [1747-lexicographically-smallest-string-after-applying-operations](https://github.com/nisanil03/Leetcode/tree/master/1747-lexicographically-smallest-string-after-applying-operations) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/nisanil03/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2092-find-all-people-with-secret](https://github.com/nisanil03/Leetcode/tree/master/2092-find-all-people-with-secret) |
+| [2097-valid-arrangement-of-pairs](https://github.com/nisanil03/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2246-maximum-employees-to-be-invited-to-a-meeting](https://github.com/nisanil03/Leetcode/tree/master/2246-maximum-employees-to-be-invited-to-a-meeting) |
 | [2400-minimum-score-after-removals-on-a-tree](https://github.com/nisanil03/Leetcode/tree/master/2400-minimum-score-after-removals-on-a-tree) |
 | [2438-find-closest-node-to-given-two-nodes](https://github.com/nisanil03/Leetcode/tree/master/2438-find-closest-node-to-given-two-nodes) |
@@ -418,6 +419,7 @@ Leetcode code saved in this Daily problem solution in this repo
 | [2078-two-furthest-houses-with-different-colors](https://github.com/nisanil03/Leetcode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2079-delete-duplicate-folders-in-system](https://github.com/nisanil03/Leetcode/tree/master/2079-delete-duplicate-folders-in-system) |
 | [2089-maximum-matrix-sum](https://github.com/nisanil03/Leetcode/tree/master/2089-maximum-matrix-sum) |
+| [2097-valid-arrangement-of-pairs](https://github.com/nisanil03/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2107-find-unique-binary-string](https://github.com/nisanil03/Leetcode/tree/master/2107-find-unique-binary-string) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/nisanil03/Leetcode/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2126-destroying-asteroids](https://github.com/nisanil03/Leetcode/tree/master/2126-destroying-asteroids) |
@@ -1966,6 +1968,7 @@ Leetcode code saved in this Daily problem solution in this repo
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nisanil03/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/nisanil03/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/nisanil03/Leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/nisanil03/Leetcode/tree/master/2977-minimum-cost-to-convert-string-ii) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/nisanil03/Leetcode/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
@@ -2000,4 +2003,16 @@ Leetcode code saved in this Daily problem solution in this repo
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nisanil03/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/nisanil03/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/nisanil03/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/nisanil03/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
