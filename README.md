@@ -659,6 +659,7 @@ Leetcode code saved in this Daily problem solution in this repo
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/nisanil03/Leetcode/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/nisanil03/Leetcode/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
 | [3863-power-grid-maintenance](https://github.com/nisanil03/Leetcode/tree/master/3863-power-grid-maintenance) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/nisanil03/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## String
 |  |
 | ------- |
@@ -1877,6 +1878,7 @@ Leetcode code saved in this Daily problem solution in this repo
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/nisanil03/Leetcode/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3761-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/nisanil03/Leetcode/tree/master/3761-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3789-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/nisanil03/Leetcode/tree/master/3789-maximize-subarrays-after-removing-one-conflicting-pair) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/nisanil03/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Recursion
 |  |
 | ------- |
