@@ -660,6 +660,7 @@ Leetcode code saved in this Daily problem solution in this repo
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/nisanil03/Leetcode/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
 | [3863-power-grid-maintenance](https://github.com/nisanil03/Leetcode/tree/master/3863-power-grid-maintenance) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/nisanil03/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/nisanil03/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |
@@ -1376,6 +1377,7 @@ Leetcode code saved in this Daily problem solution in this repo
 | [3761-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/nisanil03/Leetcode/tree/master/3761-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3789-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/nisanil03/Leetcode/tree/master/3789-maximize-subarrays-after-removing-one-conflicting-pair) |
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/nisanil03/Leetcode/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/nisanil03/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sliding Window
 |  |
 | ------- |
